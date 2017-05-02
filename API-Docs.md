@@ -18,7 +18,7 @@
 
 
 ## Authorization 
-#### GetVerifyCode `/auth/register/smsverifycode` [POST]
+#### 获取验证码 `/auth/register/smsverifycode` [POST]
 - **RequestBody**
 ```
 {
@@ -33,7 +33,7 @@
 {}
 ```
 
-#### LoginWithPhone `/auth/signin/userpass` [POST]
+#### 手机登录 `/auth/signin/userpass` [POST]
 - **RequestBody**
 ```
 {
