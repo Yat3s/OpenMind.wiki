@@ -1,2 +1,2 @@
 - [Specification](http://asdasdasda)
-  - [Authorization](http://asdasdasda)
+  - [API Docs](http://asdasdasda)
