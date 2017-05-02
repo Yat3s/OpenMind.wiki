@@ -1,2 +1,2 @@
 - [Specification](http://asdasdasda)
-  - [API Docs](http://asdasdasda)
+  - [API Docs](https://github.com/Yat3s/OpenMind/wiki/API-Docs)
