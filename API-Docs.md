@@ -1,9 +1,9 @@
 ## Environment
-> Product: http://api.opentown.com 
+> Product: http://api.opentown.cn
 
-> Stage: http://api.opentown.com  
+> Stage: http://api.opentown.cn
 
-> Test: http://api.opentown.com  
+> Test: http://api.opentown.cn  
 
 ## Error 
 如果有错误，返回error字段
